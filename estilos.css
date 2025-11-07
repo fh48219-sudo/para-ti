@@ -1,0 +1,36 @@
+/* ESTILOS GENERALES DEL CUERPO DE LA PÁGINA */
+body {
+    display: flex; /* Usaremos flexbox para centrar el contenido (opcional) */
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh; /* Ocupa toda la altura de la pantalla */
+    background-color: #f0f0f0; /* Fondo gris claro */
+    font-family: sans-serif; /* Fuente genérica para el texto */
+}
+
+/* ESTILO ESPECÍFICO PARA EL ELEMENTO CON LA CLASE .Flores_Rojas */
+.Flores_Rojas {
+    /* Propiedades que vi en tu imagen */
+    position: absolute; /* Esto lo hace flotar */
+    font-family: "Comic Sans MS", cursive, sans-serif; /* Cambié la fuente para un ejemplo más visual */
+    font-size: 20px; /* Tu 'top: 20px;' era un tamaño de fuente en la imagen, lo ajusto aquí */
+    
+    /* Aplicamos la transformación que pusiste */
+    transform: translateX(-50%); /* Mueve el elemento a la mitad de su ancho hacia la izquierda */
+    
+    /* Estilos de color (los que pusiste como --petal-grad-start, etc.) */
+    color: #FFFFFF; /* Color de texto blanco */
+    background: linear-gradient(to right, #FF4500, #8B0000); /* Gradiente de naranja a rojo oscuro */
+    padding: 10px 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.2);
+}
+
+/* Si quieres que el texto diga "Te quiero" */
+.Flores_Rojas::before {
+    content: "Te quiero"; /* Esta es la forma estándar de poner texto que no está en el HTML */
+    display: block;
+    text-align: center;
+    margin-bottom: 5px;
+}
